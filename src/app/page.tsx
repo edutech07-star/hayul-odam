@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Sparkles, Loader2, AlertCircle } from "lucide-react";
-import GanadiCharacter from "@/components/GanadiCharacter";
 import SubjectSelector from "@/components/SubjectSelector";
 import ImageUploader from "@/components/ImageUploader";
 import ProblemSettings from "@/components/ProblemSettings";
@@ -85,17 +84,15 @@ export default function Home() {
         <header className="sticky top-0 z-10 bg-white/85 backdrop-blur-sm border-b border-pink-100 shadow-sm">
           <div className="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between">
             <div className="flex items-center gap-1">
-              <GanadiCharacter className="w-10 h-12 -mb-1" />
               <div className="flex items-center gap-1.5">
                 <div className="w-7 h-7 rounded-xl bg-gradient-to-br from-pink-400 to-rose-400 flex items-center justify-center">
                   <Sparkles size={13} className="text-white" />
                 </div>
                 <div>
-                  <h1 className="font-bold text-gray-800 text-base leading-tight">하율이의 오답노트</h1>
+                  <h1 className="font-bold text-gray-800 text-base leading-tight">정하율의 오답노트</h1>
                   <p className="text-xs text-pink-400">AI 문제 생성기</p>
                 </div>
               </div>
-              <GanadiCharacter className="w-10 h-12 -mb-1" flip />
             </div>
             {step === "done" && (
               <button
@@ -112,9 +109,6 @@ export default function Home() {
           {/* 히어로 섹션 */}
           {step === "input" && (
             <div className="text-center space-y-4 animate-fade-in-up">
-              <div className="flex justify-center">
-                <GanadiCharacter className="w-36 h-40 animate-float" />
-              </div>
               <div>
                 <h2 className="text-2xl font-black gradient-text">
                   문제를 올려줘! 📸
@@ -130,9 +124,6 @@ export default function Home() {
           {/* 로딩 섹션 */}
           {isLoading && (
             <div className="text-center space-y-5 py-8 animate-fade-in-up">
-              <div className="flex justify-center">
-                <GanadiCharacter className="w-32 h-36 animate-float" />
-              </div>
               <div className="space-y-2">
                 <div className="flex items-center justify-center gap-2">
                   <Loader2 size={22} className="text-pink-400 animate-spin" />
@@ -242,7 +233,7 @@ export default function Home() {
         </div>
 
         <footer className="text-center py-6 text-xs text-pink-300">
-          하율이의 오답노트 · Powered by GPT-4o ✨
+          정하율의 오답노트 · Powered by GPT-4o ✨
         </footer>
       </main>
     </>

@@ -1,6 +1,6 @@
 "use client";
 
-/** 하율이의 오답노트 마스코트 - 하얀 곰 캐릭터 SVG */
+/** 정하율이의 오답노트 마스코트 - 핑크 리본 SVG */
 export default function GanadiCharacter({ className = "", flip = false }: { className?: string; flip?: boolean }) {
   return (
     <svg
@@ -10,58 +10,65 @@ export default function GanadiCharacter({ className = "", flip = false }: { clas
       xmlns="http://www.w3.org/2000/svg"
       style={flip ? { transform: "scaleX(-1)" } : undefined}
     >
-      {/* 귀 (왼쪽) */}
-      <circle cx="36" cy="28" r="14" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="2" />
-      <circle cx="36" cy="28" r="8" fill="#FFD6E7" opacity="0.8" />
+      {/* 왼쪽 꼬리 (스트리머) */}
+      <path
+        d="M 52 78 Q 38 100 30 130 Q 38 132 46 128 Q 54 110 60 92 Z"
+        fill="#FF9FBE"
+        stroke="#E5577E"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <path d="M 50 92 Q 44 108 40 122" stroke="#E5577E" strokeWidth="1" fill="none" opacity="0.4" />
 
-      {/* 귀 (오른쪽) */}
-      <circle cx="84" cy="28" r="14" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="2" />
-      <circle cx="84" cy="28" r="8" fill="#FFD6E7" opacity="0.8" />
+      {/* 오른쪽 꼬리 (스트리머) */}
+      <path
+        d="M 68 78 Q 82 100 90 130 Q 82 132 74 128 Q 66 110 60 92 Z"
+        fill="#FF9FBE"
+        stroke="#E5577E"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <path d="M 70 92 Q 76 108 80 122" stroke="#E5577E" strokeWidth="1" fill="none" opacity="0.4" />
 
-      {/* 머리 */}
-      <ellipse cx="60" cy="60" rx="34" ry="32" fill="#FAFAFA" stroke="#E0E0E0" strokeWidth="2" />
+      {/* 왼쪽 리본 루프 */}
+      <path
+        d="M 60 65 Q 28 38 16 62 Q 10 78 28 82 Q 46 84 60 75 Z"
+        fill="#FFB3D1"
+        stroke="#E5577E"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      <ellipse cx="28" cy="62" rx="6" ry="4" fill="#FFD6E7" opacity="0.7" />
 
-      {/* 볼터치 */}
-      <ellipse cx="38" cy="68" rx="10" ry="6.5" fill="#FFB3C6" opacity="0.5" />
-      <ellipse cx="82" cy="68" rx="10" ry="6.5" fill="#FFB3C6" opacity="0.5" />
+      {/* 오른쪽 리본 루프 */}
+      <path
+        d="M 60 65 Q 92 38 104 62 Q 110 78 92 82 Q 74 84 60 75 Z"
+        fill="#FFB3D1"
+        stroke="#E5577E"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      <ellipse cx="92" cy="62" rx="6" ry="4" fill="#FFD6E7" opacity="0.7" />
 
-      {/* 눈 */}
-      <circle cx="49" cy="55" r="7.5" fill="white" stroke="#E0E0E0" strokeWidth="1" />
-      <circle cx="71" cy="55" r="7.5" fill="white" stroke="#E0E0E0" strokeWidth="1" />
-      <circle cx="50" cy="55" r="4.5" fill="#2C2C2C" />
-      <circle cx="72" cy="55" r="4.5" fill="#2C2C2C" />
-      <circle cx="52" cy="53" r="1.8" fill="white" />
-      <circle cx="74" cy="53" r="1.8" fill="white" />
-      <circle cx="48.5" cy="57" r="0.9" fill="white" />
-      <circle cx="70.5" cy="57" r="0.9" fill="white" />
-
-      {/* 코 */}
-      <ellipse cx="60" cy="65" rx="7" ry="5" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="1.2" />
-      <ellipse cx="60" cy="64" rx="3.5" ry="2.5" fill="#FFAABB" />
-
-      {/* 입 */}
-      <path d="M 56 69 Q 60 74 64 69" stroke="#FFAABB" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-
-      {/* 몸통 */}
-      <ellipse cx="60" cy="116" rx="28" ry="30" fill="#FAFAFA" stroke="#E0E0E0" strokeWidth="2" />
-
-      {/* 배 */}
-      <ellipse cx="60" cy="118" rx="18" ry="22" fill="#FFF0F7" stroke="#FFD6E7" strokeWidth="1" />
-
-      {/* 앞발 (왼쪽) */}
-      <ellipse cx="32" cy="122" rx="10" ry="14" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="1.5" transform="rotate(18 32 122)" />
-      <ellipse cx="27" cy="131" rx="4.5" ry="3" fill="#E0E0E0" opacity="0.7" />
-
-      {/* 앞발 (오른쪽) */}
-      <ellipse cx="88" cy="122" rx="10" ry="14" fill="#F5F5F5" stroke="#E0E0E0" strokeWidth="1.5" transform="rotate(-18 88 122)" />
-      <ellipse cx="93" cy="131" rx="4.5" ry="3" fill="#E0E0E0" opacity="0.7" />
-
-      {/* 꼬리 */}
-      <circle cx="88" cy="112" r="8" fill="#FAFAFA" stroke="#E0E0E0" strokeWidth="1.5" />
+      {/* 중앙 매듭 */}
+      <rect
+        x="50"
+        y="58"
+        width="20"
+        height="22"
+        rx="5"
+        fill="#FF7FA8"
+        stroke="#E5577E"
+        strokeWidth="2"
+      />
+      <path d="M 53 64 Q 60 66 67 64" stroke="#FFD6E7" strokeWidth="1.5" fill="none" opacity="0.7" />
+      <path d="M 53 72 Q 60 74 67 72" stroke="#FFD6E7" strokeWidth="1.5" fill="none" opacity="0.7" />
 
       {/* 반짝이 장식 */}
-      <path d="M 18 45 L 20 41 L 22 45 L 26 47 L 22 49 L 20 53 L 18 49 L 14 47 Z" fill="#FFD6E7" opacity="0.8" />
-      <path d="M 96 38 L 97.5 35 L 99 38 L 102 39.5 L 99 41 L 97.5 44 L 96 41 L 93 39.5 Z" fill="#FFB3C6" opacity="0.7" />
+      <path d="M 14 30 L 16 26 L 18 30 L 22 32 L 18 34 L 16 38 L 14 34 L 10 32 Z" fill="#FFD6E7" opacity="0.9" />
+      <path d="M 100 24 L 101.5 21 L 103 24 L 106 25.5 L 103 27 L 101.5 30 L 100 27 L 97 25.5 Z" fill="#FFB3C6" opacity="0.8" />
+      <circle cx="58" cy="45" r="2" fill="#FFD6E7" opacity="0.7" />
+      <circle cx="62" cy="48" r="1.3" fill="#FFE0EC" opacity="0.8" />
     </svg>
   );
 }
